@@ -1037,6 +1037,10 @@ a.biblio-thumb:hover {
     padding: 0.5rem;
 }
 
+a.biblio-thumb.no-cover {
+    text-decoration: none;
+}
+
 .biblio-record {
     font-size: 1.05rem;
     line-height: 1.6;
