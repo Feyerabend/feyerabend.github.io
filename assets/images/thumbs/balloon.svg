@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 220">
+  <!-- the balloon of Balloon's start screen (host/index.html), on a card -->
+  <rect width="170" height="220" fill="#fff"/>
+  <g transform="translate(19 14)" fill="none" stroke="#000" stroke-width="2">
+    <path d="M66 6 C 30 6 10 32 10 60 C 10 88 34 104 48 122 L 84 122 C 98 104 122 88 122 60 C 122 32 102 6 66 6 Z" fill="#fff"/>
+    <path d="M66 6 C 50 20 44 44 46 70 C 47 92 52 108 56 122"/>
+    <path d="M66 6 C 82 20 88 44 86 70 C 85 92 80 108 76 122"/>
+    <path d="M66 6 L 66 122"/>
+    <path d="M12 52 C 40 60 92 60 120 52" stroke-width="1.5"/>
+    <path d="M22 90 C 46 98 86 98 110 90" stroke-width="1.5"/>
+    <path d="M48 122 L 54 146 M84 122 L 78 146 M60 122 L 58 146 M72 122 L 74 146" stroke-width="1.5"/>
+    <rect x="52" y="146" width="28" height="18" fill="#fff"/>
+    <path d="M52 152 L 80 152" stroke-width="1.5"/>
+  </g>
+  <text x="85" y="206" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="1.5">Balloon</text>
+</svg>

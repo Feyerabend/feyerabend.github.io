@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 220">
+  <!-- Kalkylark on a green phosphor screen: the budget example of its README -->
+  <rect width="170" height="220" fill="#0b120b"/>
+  <g font-family="Menlo, 'IBM Plex Mono', monospace" font-size="9" fill="#5cff7a">
+    <text x="10" y="22">B8 (V) @SUM(B3...B6)</text>
+    <text x="10" y="40" opacity="0.7">     A        B</text>
+    <text x="10" y="58">1 Budget  November</text>
+    <text x="10" y="76">3 Rent      9500.00</text>
+    <text x="10" y="91">4 Food      4200.00</text>
+    <text x="10" y="106">5 Transp     970.00</text>
+    <text x="10" y="121">6 Other     1500.00</text>
+    <rect x="58" y="130" width="66" height="12" fill="#5cff7a"/>
+    <text x="10" y="139">8 Total</text>
+    <text x="61" y="139" fill="#0b120b">   16170.00</text>
+    <text x="10" y="154">9 Per day    539.00</text>
+  </g>
+  <text x="85" y="200" text-anchor="middle" font-family="Menlo, 'IBM Plex Mono', monospace" font-size="12" letter-spacing="2" fill="#5cff7a">KALKYLARK</text>
+</svg>

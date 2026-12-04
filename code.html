@@ -110,7 +110,7 @@
 
             <ul class="biblio-list">
                 <li class="biblio-entry">
-                    <span class="biblio-thumb no-cover">Smalltalk-80<br>&amp; Star</span>
+                    <a class="biblio-thumb" href="https://feyerabend.github.io/balloon/" target="_blank"><img src="assets/images/thumbs/balloon.svg" alt="Balloon - a balloon, from its start screen"></a>
                     <div class="biblio-record">
                         <p class="biblio-title">Balloon</p>
                         <p class="biblio-subtitle">Smalltalk-80 and a Star-like desktop, after the Blue Book</p>
@@ -126,13 +126,16 @@
                     </div>
                 </li>
                 <li class="biblio-entry">
-                    <span class="biblio-thumb no-cover">Lisp<br>Machine</span>
+                    <a class="biblio-thumb" href="https://feyerabend.github.io/lantern/lisp.html" target="_blank"><img src="assets/images/thumbs/lantern.svg" alt="Lantern - a drawn lantern"></a>
                     <div class="biblio-record">
                         <p class="biblio-title">Lantern</p>
                         <p class="biblio-subtitle">A Lisp Machine of your own, in a browser tab</p>
                         <p class="biblio-meta">
                             C • WebAssembly • Common Lisp • MIT<br>
-                            In the spirit of the MIT CADR and the Symbolics machines: windows, editor, debugger
+                            In the spirit of the MIT CADR and the Symbolics machines: a C kernel with tagged memory,
+                            a garbage collector and a bytecode VM, and above it everything in Lisp, to read and change
+                            while it runs: the compiler (which compiles itself at boot), windows, Listeners, Zmacs,
+                            the Inspector, a debugger with restarts. The language is most of Common Lisp, CLOS included
                         </p>
                         <p class="biblio-links">
                             <a href="https://github.com/Feyerabend/lantern" target="_blank">Repository</a>
@@ -171,13 +174,17 @@
                     </div>
                 </li>
                 <li class="biblio-entry">
-                    <span class="biblio-thumb no-cover">VisiCalc</span>
+                    <a class="biblio-thumb" href="https://github.com/Feyerabend/kalkylark" target="_blank"><img src="assets/images/thumbs/kalkylark.svg" alt="Kalkylark - a budget on a green phosphor screen"></a>
                     <div class="biblio-record">
                         <p class="biblio-title">Kalkylark</p>
-                        <p class="biblio-subtitle">A VisiCalc-style spreadsheet for VT100 terminals</p>
+                        <p class="biblio-subtitle">The spreadsheet, from VisiCalc to minimal recalculation, for VT100 terminals</p>
                         <p class="biblio-meta">
-                            Portable C<br>
-                            Written from scratch, to see the architecture of the first spreadsheet
+                            Portable C, no dependencies • phosphor green, amber or white<br>
+                            Four steps, each a copy of the last plus what the next years added, so that a diff
+                            shows the step: 1979, VisiCalc's screen and one-pass order; 1983, Lotus 1-2-3's
+                            iteration, what-if tables, <code>@IF</code> and relative copying; 1989, a workbook of
+                            26 sheets and three-dimensional ranges; 1990, minimal recalculation over a kept
+                            dependency graph
                         </p>
                         <p class="biblio-links">
                             <a href="https://github.com/Feyerabend/kalkylark" target="_blank">Repository</a>

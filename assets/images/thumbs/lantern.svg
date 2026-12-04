@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 220">
+  <!-- a lantern, drawn for Lantern in the same line as Balloon's balloon -->
+  <rect width="170" height="220" fill="#fff"/>
+  <g fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round">
+    <!-- ring and hook -->
+    <circle cx="85" cy="20" r="8"/>
+    <path d="M85 28 L 85 36"/>
+    <!-- cap -->
+    <path d="M60 52 L 70 38 L 100 38 L 110 52 Z" fill="#fff"/>
+    <path d="M54 52 L 116 52 L 116 58 L 54 58 Z" fill="#fff"/>
+    <!-- glass with its frame -->
+    <path d="M58 58 L 58 150 M112 58 L 112 150"/>
+    <path d="M71 58 L 71 150 M99 58 L 99 150" stroke-width="1.5"/>
+    <!-- light, as rays on the glass -->
+    <path d="M85 78 L 85 72 M76 84 L 72 80 M94 84 L 98 80 M74 98 L 68 98 M96 98 L 102 98" stroke-width="1.5"/>
+    <!-- flame and wick -->
+    <path d="M85 86 C 78 98 78 110 85 114 C 92 110 92 98 85 86 Z" fill="#000"/>
+    <path d="M85 114 L 85 122"/>
+    <path d="M77 122 L 93 122 L 93 132 L 77 132 Z" fill="#fff"/>
+    <!-- base -->
+    <path d="M54 150 L 116 150 L 116 158 L 54 158 Z" fill="#fff"/>
+    <path d="M60 158 L 64 168 L 106 168 L 110 158"/>
+  </g>
+  <text x="85" y="206" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="1.5">Lantern</text>
+</svg>
